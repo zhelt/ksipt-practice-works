@@ -1,0 +1,46 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\WSR\\source\\repos\\ConsoleApp_02_12_2026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1094B23-834B-44EB-AAF5-B503352645E2}|ConsoleApp_02_12_2026\\ConsoleApp_02_12_2026.csproj|c:\\users\\wsr\\source\\repos\\consoleapp_02_12_2026\\consoleapp_02_12_2026\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1094B23-834B-44EB-AAF5-B503352645E2}|ConsoleApp_02_12_2026\\ConsoleApp_02_12_2026.csproj|solutionrelative:consoleapp_02_12_2026\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\WSR\\source\\repos\\ConsoleApp_02_12_2026\\ConsoleApp_02_12_2026\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp_02_12_2026\\Program.cs",
+              "ToolTip": "C:\\Users\\WSR\\source\\repos\\ConsoleApp_02_12_2026\\ConsoleApp_02_12_2026\\Program.cs",
+              "RelativeToolTip": "ConsoleApp_02_12_2026\\Program.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAgwCwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T10:24:32.044Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

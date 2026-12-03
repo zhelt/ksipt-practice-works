@@ -1,0 +1,16 @@
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\bin\Debug\net10.0\ConsoleApp_02_12_2026.exe
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\bin\Debug\net10.0\ConsoleApp_02_12_2026.deps.json
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\bin\Debug\net10.0\ConsoleApp_02_12_2026.runtimeconfig.json
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\bin\Debug\net10.0\ConsoleApp_02_12_2026.runtimeconfig.dev.json
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\bin\Debug\net10.0\ConsoleApp_02_12_2026.dll
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\bin\Debug\net10.0\ConsoleApp_02_12_2026.pdb
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\obj\Debug\net10.0\ConsoleApp_02_12_2026.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\obj\Debug\net10.0\ConsoleApp_02_12_2026.AssemblyInfoInputs.cache
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\obj\Debug\net10.0\ConsoleApp_02_12_2026.AssemblyInfo.cs
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\obj\Debug\net10.0\ConsoleApp_02_12_2026.csproj.CoreCompileInputs.cache
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\obj\Debug\net10.0\ConsoleApp_02_12_2026.dll
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\obj\Debug\net10.0\refint\ConsoleApp_02_12_2026.dll
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\obj\Debug\net10.0\ConsoleApp_02_12_2026.pdb
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\obj\Debug\net10.0\ConsoleApp_02_12_2026.genruntimeconfig.cache
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\obj\Debug\net10.0\ref\ConsoleApp_02_12_2026.dll
+C:\Users\WSR\source\repos\ConsoleApp_02_12_2026\ConsoleApp_02_12_2026\obj\Debug\net10.0\ConsoleA.19B55894.Up2Date
