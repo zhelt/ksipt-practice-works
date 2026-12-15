@@ -1,0 +1,15 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:CompileBindings="False"
+        x:Class="AvaloniaPracticeZheltov11112026.EditProjectsWindow"
+        Title="EditProjectWindow">
+        <Grid RowDefinitions="* * * *" ShowGridLines="True">
+            <TextBox Grid.Row="0" Name="IdTextBox" IsEnabled="False" Text="{Binding Id}"/>
+            <TextBox Grid.Row="1" Name="NameTextBox" Text="{Binding Name}"/>
+            <TextBox Grid.Row="2" Name="CustomerTextBox" Text="{Binding Customer}"/>
+            <Button Grid.Row="3" Click="Button_Save">Сохранить</Button>
+        </Grid>
+</Window>

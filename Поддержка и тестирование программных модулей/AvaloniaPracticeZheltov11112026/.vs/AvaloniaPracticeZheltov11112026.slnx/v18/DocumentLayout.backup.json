@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\edittaskwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\edittaskwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\editprojectwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\editprojectwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\mainwindow.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\mainwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\edittaskwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\edittaskwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\models\\project.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\app.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\context\\zhbdcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\context\\zhbdcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\editprojectwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\editprojectwindow.axaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|c:\\users\\class_student\\source\\repos\\avaloniapracticezheltov11112026\\avaloniapracticezheltov11112026\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6406A7BA-A631-2D05-F7BF-BC1256A9A71B}|AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026.csproj|solutionrelative:avaloniapracticezheltov11112026\\models\\task.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{73068c07-fba1-453f-99ae-6edf972119b2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditProjectWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\EditProjectWindow.axaml",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\EditProjectWindow.axaml",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\EditProjectWindow.axaml",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\EditProjectWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-18T10:13:23.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditTaskWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\EditTaskWindow.axaml",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\EditTaskWindow.axaml",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\EditTaskWindow.axaml",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\EditTaskWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-18T10:12:05.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditTaskWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\EditTaskWindow.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\EditTaskWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\EditTaskWindow.axaml.cs",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\EditTaskWindow.axaml.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA9wAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-18T10:12:05.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EditProjectWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\EditProjectWindow.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\EditProjectWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\EditProjectWindow.axaml.cs",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\EditProjectWindow.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T11:15:19.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Task.cs",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\Models\\Task.cs",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\Models\\Task.cs",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\Models\\Task.cs",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\Models\\Task.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T10:26:33.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "App.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\App.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\App.axaml.cs",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\App.axaml.cs",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\App.axaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T10:30:04.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Project.cs",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\Models\\Project.cs",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\Models\\Project.cs",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\Models\\Project.cs",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\Models\\Project.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T10:26:32.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\Program.cs",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\Program.cs",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\Program.cs",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T10:26:25.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ZhbdContext.cs",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\Context\\ZhbdContext.cs",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\Context\\ZhbdContext.cs",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\Context\\ZhbdContext.cs",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\Context\\ZhbdContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T10:23:56.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.axaml",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\MainWindow.axaml",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\MainWindow.axaml",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\MainWindow.axaml",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\MainWindow.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-11T10:14:37.036Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.axaml.cs",
+              "DocumentMoniker": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\MainWindow.axaml.cs",
+              "RelativeDocumentMoniker": "AvaloniaPracticeZheltov11112026\\MainWindow.axaml.cs",
+              "ToolTip": "C:\\Users\\class_student\\source\\repos\\AvaloniaPracticeZheltov11112026\\AvaloniaPracticeZheltov11112026\\MainWindow.axaml.cs",
+              "RelativeToolTip": "AvaloniaPracticeZheltov11112026\\MainWindow.axaml.cs",
+              "ViewState": "AgIAAMQAAAAAAAAAAAAqwI4AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T10:14:33.325Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
